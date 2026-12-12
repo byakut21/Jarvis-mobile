@@ -22,8 +22,10 @@ _Son güncelleme: 13.12.2026_
 - ✅ `expo-doctor` 18/20 (kalan 2 kontrol Expo sunucusuna erişim gerektirdiği için bu ortamda çalışamadı)
 - ✅ Türkçe ses arşivi indirildi, boyut + SHA-256 + lisans doğrulandı
 
+- ✅ GitHub Actions ile Android APK derlemesi başarılı (derleme 1, ~209 MB, arm64) — Releases'te yayınlandı
+
 ## Henüz test EDİLMEDİ (gerçek telefon / EAS hesabı gerekir)
-- [ ] Native derleme (EAS Build) — Expo hesabı bağlantısı gerekiyor
+- [ ] iOS derlemesi (EAS Build + Apple Developer hesabı gerekiyor)
 - [ ] Qwen3.5 GGUF indirme + yükleme + Türkçe sohbet kalitesi
 - [ ] Whisper ses tanıma ve Piper seslendirme gerçek cihazda
 - [ ] Bildirim, takvim, alarm, uygulama açma izinleri
