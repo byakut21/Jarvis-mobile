@@ -4,6 +4,7 @@
   "main": "expo-router/entry",
   "dependencies": {
     "@dr.pogodin/react-native-fs": "2.41.0",
+    "@expo/vector-icons": "^15.0.2",
     "@kesha-antonov/react-native-background-downloader": "4.8.0",
     "@react-native-community/netinfo": "12.0.1",
     "buffer": "6.0.3",
@@ -26,6 +27,7 @@
     "expo-splash-screen": "~58.0.15",
     "expo-sqlite": "~58.0.19",
     "expo-status-bar": "~58.0.6",
+    "expo-system-ui": "~58.0.7",
     "llama.rn": "0.13.0",
     "react": "19.3.0",
     "react-native": "0.88.2",

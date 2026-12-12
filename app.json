@@ -17,7 +17,16 @@
         "NSCalendarsFullAccessUsageDescription": "JARVIS, istediğinde takvimine etkinlik eklemek ve etkinliklerini göstermek için takvime erişir.",
         "NSRemindersUsageDescription": "JARVIS, istediğinde hatırlatıcı oluşturmak için Anımsatıcılar uygulamasına erişir.",
         "NSRemindersFullAccessUsageDescription": "JARVIS, istediğinde hatırlatıcı oluşturmak için Anımsatıcılar uygulamasına erişir.",
-        "LSApplicationQueriesSchemes": ["tel", "sms", "mailto", "maps", "comgooglemaps", "whatsapp", "youtube", "spotify"]
+        "LSApplicationQueriesSchemes": [
+          "tel",
+          "sms",
+          "mailto",
+          "maps",
+          "comgooglemaps",
+          "whatsapp",
+          "youtube",
+          "spotify"
+        ]
       }
     },
     "android": {
@@ -78,7 +87,10 @@
         "llama.rn",
         {
           "enableEntitlements": true,
-          "entitlementsProfile": ["preview", "production"],
+          "entitlementsProfile": [
+            "preview",
+            "production"
+          ],
           "forceCxx20": true,
           "enableOpenCLAndHexagon": true
         }
@@ -88,14 +100,17 @@
         {
           "android": {
             "minSdkVersion": 26,
-            "buildArchs": ["arm64-v8a"],
+            "buildArchs": [
+              "arm64-v8a"
+            ],
             "enableMinifyInReleaseBuilds": false
           },
           "ios": {
             "deploymentTarget": "16.4"
           }
         }
-      ]
+      ],
+      "./plugins/withAndroidQueries"
     ],
     "experiments": {
       "typedRoutes": true
