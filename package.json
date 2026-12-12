@@ -1,7 +1,7 @@
 {
   "name": "jarvis-mobile",
-  "version": "1.0.0",
-  "main": "index.ts",
+  "version": "0.1.0",
+  "main": "expo-router/entry",
   "dependencies": {
     "@dr.pogodin/react-native-fs": "2.41.0",
     "@kesha-antonov/react-native-background-downloader": "4.8.0",
@@ -44,10 +44,13 @@
     "typescript": "~6.0.3"
   },
   "scripts": {
-    "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
-    "web": "expo start --web"
+    "start": "expo start --dev-client",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "typecheck": "tsc --noEmit",
+    "doctor": "expo-doctor",
+    "build:android": "eas build -p android --profile preview",
+    "build:ios": "eas build -p ios --profile preview"
   },
   "private": true
 }
